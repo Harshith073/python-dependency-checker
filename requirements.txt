@@ -1,0 +1,6 @@
+# Core dependencies
+packaging>=20.0
+
+# Optional: TOML support for Pipfile and pyproject.toml
+# For Python < 3.11
+tomli>=1.0.0;python_version<"3.11"
